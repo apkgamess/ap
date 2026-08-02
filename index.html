@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Top Mobile Game Downloads — Fast & Secure APKs</title>
+  <meta name="description" content="Download top mobile games quickly and securely. Mobile-first design, fast mirrors and one-tap downloads." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="canonical" href="https://example.com/" />
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Top Mobile Game Downloads — Fast & Secure APKs" />
+  <meta property="og:description" content="Download top mobile games quickly and securely. Mobile-first design, fast mirrors and one-tap downloads." />
+  <meta property="og:url" content="https://example.com/" />
+  <meta property="og:image" content="https://share.google/dxo51RZTZsRkZzS62" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Mobile-first styles */
+    :root{
+      --bg:#071029;
+      --card:#0d1622;
+      --muted:#9aa7bd;
+      --accent1:#7c3aed;
+      --accent2:#06b6d4;
+      --radius:14px;
+      --gap:12px;
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%; margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; background:
+      radial-gradient(600px 200px at 10% 10%, rgba(124,58,237,0.06), transparent),
+      radial-gradient(500px 180px at 90% 90%, rgba(6,182,212,0.03), transparent),
+      var(--bg); color:#e7eef8; -webkit-font-smoothing:antialiased;}
+    a{color:inherit; text-decoration:none}
+
+    /* Header */
+    header{position:sticky; top:0; z-index:50; background:linear-gradient(180deg, rgba(7,10,20,0.7), rgba(7,10,20,0.45)); backdrop-filter:blur(6px); border-bottom:1px solid rgba(255,255,255,0.03)}
+    .nav{max-width:1100px; margin:0 auto; padding:12px 16px; display:flex; align-items:center; justify-content:space-between; gap:12px}
+    .brand{display:flex; align-items:center; gap:12px}
+    .logo{
+      width:44px; height:44px; border-radius:10px; background:linear-gradient(90deg,var(--accent1),var(--accent2));
+      display:flex; align-items:center; justify-content:center; font-weight:800; color:white; box-shadow:0 8px 22px rgba(12,15,26,0.6);
+    }
+    nav ul{display:flex; gap:12px; list-style:none; margin:0; padding:0; align-items:center}
+    nav a.navlink{font-weight:600; color:var(--muted); font-size:14px}
+
+    /* Hero */
+    .hero{max-width:1100px; margin:18px auto; padding:18px 16px; display:flex; gap:18px; align-items:flex-start; flex-wrap:wrap}
+    .hero-left{flex:1; min-width:260px}
+    .kicker{display:inline-block; background:rgba(255,255,255,0.02); padding:6px 10px; border-radius:999px; color:var(--muted); font-size:13px; margin-bottom:12px}
+    h1{margin:0 0 10px; font-size:22px; line-height:1.06}
+    p.lead{margin:0 0 16px; color:var(--muted)}
+    .cta{display:flex; gap:10px; align-items:center}
+
+    .btn{
+      display:inline-flex; align-items:center; gap:8px; padding:10px 14px; border-radius:12px; font-weight:700; cursor:pointer;
+      background:linear-gradient(90deg,var(--accent1),var(--accent2)); color:#fff; box-shadow:0 8px 26px rgba(124,58,237,0.12);
+      transition:transform .18s ease, box-shadow .18s ease;
+    }
+    .btn.secondary{background:transparent; border:1px solid rgba(255,255,255,0.04); color:var(--muted); font-weight:600}
+
+    /* Grid - MOBILE default 2 columns */
+    .container{max-width:1100px; margin:0 auto; padding:0 16px}
+    .grid{display:grid; grid-template-columns:repeat(2,1fr); gap:var(--gap); margin-top:12px}
+
+    /* Card */
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:var(--radius); padding:12px; display:flex; gap:12px; align-items:center; border:1px solid rgba(255,255,255,0.02); transform:translateY(6px); opacity:0; transition:opacity .6s ease, transform .6s cubic-bezier(.2,.9,.2,1)}
+    .card.revealed{opacity:1; transform:translateY(0)}
+    .thumb{width:84px; height:84px; border-radius:10px; overflow:hidden; background:#08121a; flex:0 0 84px; display:block; box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .thumb img{width:100%; height:100%; object-fit:cover; display:block}
+
+    .meta{flex:1; min-width:0}
+    .title{font-weight:700; margin:0 0 6px; font-size:15px}
+    .desc{margin:0; color:var(--muted); font-size:13px; line-height:1.3}
+    .meta .size{font-size:12px; color:var(--muted); margin-top:8px}
+
+    .actions{display:flex; flex-direction:column; gap:8px; align-items:flex-end}
+    .download{background:linear-gradient(90deg,#10b981,#06b6d4); color:#02111a; padding:8px 12px; border-radius:10px; font-weight:800; text-decoration:none; box-shadow:0 8px 20px rgba(6,182,212,0.12); transition:transform .16s ease}
+    .download.pulse{animation:pulse 2s infinite}
+    .details{background:transparent; border:1px solid rgba(255,255,255,0.04); padding:8px 10px; border-radius:10px; color:var(--muted); text-decoration:none; font-weight:600}
+
+    @keyframes pulse{
+      0%{transform:scale(1)}
+      50%{transform:scale(1.03)}
+      100%{transform:scale(1)}
+    }
+
+    /* Desktop: 4 columns and vertical stacking inside cards */
+    @media(min-width:900px){
+      .grid{grid-template-columns:repeat(4,1fr)}
+      .card{flex-direction:column; align-items:stretch; padding:14px}
+      .thumb{width:100%; height:120px; border-radius:10px; flex:0 0 auto}
+      .actions{flex-direction:row; justify-content:space-between; margin-top:12px}
+    }
+
+    /* Footer */
+    footer{max-width:1100px; margin:28px auto; padding:18px 16px; color:var(--muted); border-top:1px solid rgba(255,255,255,0.02)}
+    .footer-grid{display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap}
+    .small{font-size:13px; color:var(--muted)}
+
+    /* Accessibility focus */
+    a:focus{outline:3px solid rgba(124,58,237,0.16); outline-offset:3px; border-radius:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav" role="navigation" aria-label="Main navigation">
+      <div class="brand">
+        <a class="logo" href="/" aria-label="Home"><span style="font-weight:800">MG</span></a>
+        <div>
+          <div style="font-weight:800">MobileGames</div>
+          <div style="font-size:12px;color:var(--muted)">Fast & Secure APKs</div>
+        </div>
+      </div>
+
+      <nav aria-label="Secondary">
+        <ul>
+          <li><a class="navlink" href="#games">Games</a></li>
+          <li><a class="navlink" href="#about">About</a></li>
+          <li><a class="navlink" href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="main-title">
+      <div class="hero-left">
+        <div class="kicker">Trusted Downloads</div>
+        <h1 id="main-title">Top Mobile Games — One Tap APK Downloads</h1>
+        <p class="lead">Browse curated mobile games and download quickly with a mobile-first design. Safe files, clear details and fast mirrors.</p>
+        <div class="cta">
+          <a class="btn" href="#games">Browse Games</a>
+          <a class="btn secondary" href="#about">How it works</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="games" class="container" aria-label="Featured games">
+      <h2 style="margin:12px 0 6px">Featured Games</h2>
+      <div class="grid" id="gamesGrid" role="list">
+        <!-- Game 1 -->
+        <article class="card" role="listitem" aria-labelledby="g1-title">
+          <div class="thumb" aria-hidden="true">
+            <img src="https://via.placeholder.com/800.png?text=Galaxy+Runner" alt="Galaxy Runner screenshot" loading="lazy" width="800" height="800">
+          </div>
+          <div class="meta">
+            <h3 class="title" id="g1-title">Block Blast</h3>
+            <p class="desc">Block Blast! is a fun and addictive puzzle game where you place blocks, clear lines, and challenge your brain to achieve the highest score possible.</p>
+            <div class="size">APK • 162 MB</div>
+          </div>
+          <div class="actions">
+            <!-- data-game used to append game slug if OGADS_LOCKER_URL is used -->
+            <a class="download pulse" href="#" data-game="Block Blast" aria-label="Block Blast">Download</a>
+            <a class="details" href="#details-g1" aria-label="Details Block Blast">Details</a>
+          </div>
+        </article>
+
+        <!-- Game 2 -->
+        <article class="card" role="listitem" aria-labelledby="g2-title">
+          <div class="thumb" aria-hidden="true">
+            <img src="https://share.google/38G0PcuNpBvpFZqq6" alt="Mystic Puzzles screenshot" loading="lazy" width="800" height="800">
+          </div>
+          <div class="meta">
+            <h3 class="title" id="g2-title">Mystic Puzzles</h3>
+            <p class="desc">Relaxing puzzle adventure with handcrafted levels and artful visuals.</p>
+            <div class="size">APK • 48 MB</div>
+          </div>
+          <div class="actions">
+            <a class="download" href="#" data-game="mystic-puzzles" aria-label="Download Mystic Puzzles">Download</a>
+            <a class="details" href="#details-g2" aria-label="Details Mystic Puzzles">Details</a>
+          </div>
+        </article>
+
+        <!-- Add more cards here (same structure) -->
+      </div>
+    </section>
+
+    <section id="about" class="container" style="margin-top:18px">
+      <h2>About</h2>
+      <p style="color:var(--muted)">We provide verified APKs and fast mirrors. Always review permissions before installing. For help, see the FAQ below.</p>
+    </section>
+
+    <section id="faq" class="container" style="margin-top:18px">
+      <h2>FAQ</h2>
+      <details>
+        <summary style="cursor:pointer">Is it safe to install APKs from this site?</summary>
+        <p style="color:var(--muted)">We scan files and provide checksums; however, always exercise caution and follow Android security best practices.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <strong>MobileGames</strong>
+        <div class="small">Fast & Secure APK Downloads</div>
+      </div>
+      <div class="small">© <span id="year"></span> MobileGames — All rights reserved</div>
+    </div>
+  </footer>
+
+  <!-- Basic JSON-LD structured data (update URLs when you publish) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@graph":[
+      {
+        "@type":"SoftwareApplication",
+        "name":"Galaxy Runner",
+        "operatingSystem":"ANDROID",
+        "applicationCategory":"Game",
+        "description":"Awesome endless runner with neon visuals.",
+        "url":"https://example.com/galaxy-runner",
+        "downloadUrl":"https://example.com/downloads/galaxy-runner.apk"
+      },
+      {
+        "@type":"SoftwareApplication",
+        "name":"Mystic Puzzles",
+        "operatingSystem":"ANDROID",
+        "applicationCategory":"Game",
+        "description":"Relaxing puzzle adventure with handcrafted levels.",
+        "url":"https://example.com/mystic-puzzles",
+        "downloadUrl":"https://example.com/downloads/mystic-puzzles.apk"
+      }
+    ]
+  }
+  </script>
+
+  <script>
+    /*
+      IMPORTANT: Paste your OgAds Direct Link into OGADS_LOCKER_URL variable below.
+      Example:
+        const OGADS_LOCKER_URL = 'https://ogads.link/xxxxxxxx';
+      If OGADS_LOCKER_URL is set (not empty) all Download buttons will use it.
+      Buttons also include data-game attributes so the script can append a ?game=slug parameter for tracking if you want.
+    */
+    const OGADS_LOCKER_URL = 'https://appsave.space/cl/i/4orl24';
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // Set year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Reveal cards on scroll (IntersectionObserver)
+      const cards = document.querySelectorAll('.card');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry, idx) => {
+            if (entry.isIntersecting) {
+              // stagger reveal
+              setTimeout(() => entry.target.classList.add('revealed'), idx * 80);
+              obs.unobserve(entry.target);
+            }
+          });
+        }, {threshold: 0.12});
+        cards.forEach(c => io.observe(c));
+      } else {
+        cards.forEach(c => c.classList.add('revealed'));
+      }
+
+      // Wire download buttons:
+      // - If OGADS_LOCKER_URL is set to anything other than the placeholder, use it for all .download links.
+      // - Otherwise links remain '#' so you can set per-button hrefs/data-download manually.
+      const downloads = document.querySelectorAll('.download');
+      downloads.forEach(btn => {
+        const gameSlug = btn.getAttribute('data-game') || '';
+        if (OGADS_LOCKER_URL && OGADS_LOCKER_URL !== 'PASTE_YOUR_OGADS_LINK_HERE') {
+          // Optionally append game param for tracking: ?game=slug
+          let url = OGADS_LOCKER_URL;
+          if (gameSlug) {
+            url += (OGADS_LOCKER_URL.includes('?') ? '&' : '?') + 'game=' + encodeURIComponent(gameSlug);
+          }
+          btn.setAttribute('href', url);
+          // open in new tab for direct links (optional)
+          btn.setAttribute('target', '_blank');
+          btn.setAttribute('rel', 'noopener noreferrer');
+        } else {
+          // keep '#' default so editor can set per-button href later
+          if (!btn.getAttribute('href') || btn.getAttribute('href') === '#') {
+            btn.setAttribute('href', '#');
+          }
+        }
+
+        // Optional lightweight click beacon (non-blocking)
+        btn.addEventListener('click', (e) => {
+          const href = btn.getAttribute('href');
+          try {
+            if (navigator.sendBeacon && href && href !== '#') {
+              navigator.sendBeacon('/_beacon', JSON.stringify({event:'download_click', url:href}));
+            }
+          } catch (err) {
+            // ignore
+          }
+          // let navigation happen
+        });
+      });
+    });
+  </script>
+</body>
+</html>
